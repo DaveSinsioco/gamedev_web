@@ -20,6 +20,8 @@ module.exports = {
       },
       fontFamily: {
         sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif'],
+        notepad: ['Consolas', '"Courier New"', 'monospace'],
+        mono: ['Consolas', '"Courier New"', 'monospace'],
         logo: ['Century Gothic', 'CenturyGothic', 'AppleGothic', 'sans-serif'],
       },
       boxShadow: {
