@@ -1,0 +1,22 @@
+{% extends 'base.html' %}
+
+{% block title %}DaveSnsc - Experience{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/experience.css') }}">
+{% endblock %}
+
+{% block content %}
+<section id="experience" class="page-section">
+    <div class="container">
+        <h1>Experience</h1>
+        <div class="experience-list">
+            <article class="experience-item">
+                <h3>Web Developer & Designer</h3>
+                <p class="role-meta">Freelance / Personal Projects</p>
+                <p>Designing and building web applications with modern frontend & backend tools.</p>
+            </article>
+        </div>
+    </div>
+</section>
+{% endblock %}

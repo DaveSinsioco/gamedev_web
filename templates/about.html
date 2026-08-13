@@ -1,0 +1,26 @@
+{% extends 'base.html' %}
+
+{% block title %}DaveSnsc - About Me{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/about.css') }}">
+{% endblock %}
+
+{% block content %}
+<section id="about" class="page-section">
+    <div class="container">
+        <h1>About Me</h1>
+        <div class="about-content">
+            <p>Hello! I'm Dave Michael Sinsioco, a passionate web developer and designer dedicated to creating clean, interactive, and responsive web applications.</p>
+            <div class="skills-list">
+                <h2>Skills & Technologies</h2>
+                <ul>
+                    <li>HTML5 & CSS3</li>
+                    <li>JavaScript</li>
+                    <li>Python & Flask</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

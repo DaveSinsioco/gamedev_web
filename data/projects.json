@@ -1,0 +1,35 @@
+{
+    "projects": [
+        {
+            "title": "html_portfolio",
+            "description": "A personal portfolio site built with Flask, HTML, CSS, and JavaScript to showcase work and contact details.",
+            "technologies": ["Flask", "HTML", "CSS", "JavaScript"],
+            "demo_url": "https://github.com/DaveSinsioco/html_portfolio",
+            "source_url": "https://github.com/DaveSinsioco/html_portfolio"
+        },
+        {
+            "title": "stacks_python_program",
+            "description": "Python stack data structure project demonstrating stack operations and practical usage patterns.",
+            "technologies": ["Python"],
+            "source_url": "https://github.com/DaveSinsioco/stacks_python_program"
+        },
+        {
+            "title": "linked_lists",
+            "description": "A Jupyter Notebook that illustrates linked list implementations and traversal algorithms in Python.",
+            "technologies": ["Python", "Jupyter Notebook"],
+            "source_url": "https://github.com/DaveSinsioco/linked_lists"
+        },
+        {
+            "title": "turn_based_rng_into_oop_format",
+            "description": "A turn-based RNG activity reworked into object-oriented Python for clearer game flow and design.",
+            "technologies": ["Python", "OOP"],
+            "source_url": "https://github.com/DaveSinsioco/turn_based_rng_into_oop_format"
+        },
+        {
+            "title": "formating_quiz_creator_into_oop_format",
+            "description": "A quiz creator application refactored into object-oriented Python for modular quiz generation and formatting.",
+            "technologies": ["Python", "OOP"],
+            "source_url": "https://github.com/DaveSinsioco/formating_quiz_creator_into_oop_format"
+        }
+    ]
+}
