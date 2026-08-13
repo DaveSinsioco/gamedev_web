@@ -3,7 +3,7 @@ import json
 from flask import Flask, render_template, request, jsonify
 
 app = Flask(__name__)
-app.secret_key = 'supersecretkey'
+app.secret_key = os.environ.get('SECRET_KEY', 'dev-fallback-not-for-prod')
 
 @app.route('/')
 def home():

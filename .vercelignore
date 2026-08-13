@@ -1,0 +1,32 @@
+# Version control
+.git
+
+# Editor config
+.vscode
+
+# Secret / local env files — never deploy these
+.env
+.env.*
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Test artifacts
+.pytest_cache/
+htmlcov/
+.coverage
+coverage.xml
+
+# Tests — not needed at runtime
+tests/
+
+# Data pipeline scripts — not part of the web app
+data_scraper.py
+csv_parser.py
+data_cleaner.py
+
+# Logs
+*.log
+logs/
