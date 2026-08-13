@@ -49,3 +49,5 @@ logs/
 
 # Scraped / generated data (keep raw source data, ignore outputs)
 data/scraped_*.json
+
+.vercel
