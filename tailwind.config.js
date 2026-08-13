@@ -2,7 +2,9 @@
 module.exports = {
   content: [
     "./templates/**/*.html",
-    "./static/js/**/*.js"
+    "./static/js/**/*.js",
+    "./app.py",
+    "./scripts/**/*.py"
   ],
   theme: {
     extend: {
