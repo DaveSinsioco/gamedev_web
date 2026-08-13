@@ -3,21 +3,20 @@
 {% block title %}DaveSnsc - About Me{% endblock %}
 
 {% block extra_css %}
-<link rel="stylesheet" href="{{ url_for('static', filename='css/about.css') }}">
 {% endblock %}
 
 {% block content %}
-<section id="about" class="page-section">
-    <div class="container">
-        <h1>About Me</h1>
-        <div class="about-content">
-            <p>Hello! I'm Dave Michael Sinsioco, a passionate web developer and designer dedicated to creating clean, interactive, and responsive web applications.</p>
+<section id="about" class="page-section py-20 relative">
+    <div class="container w-[90%] max-w-[1140px] mx-auto px-4">
+        <h1 class="text-[clamp(2rem,5vw,3.2rem)] font-bold text-[#f8fafc] mb-3">About Me</h1>
+        <div class="about-content bg-transparent border-none rounded-none p-0 shadow-none">
+            <p class="text-[1.1rem] leading-[1.8] mb-8 text-[#94a3b8]">Hello! I'm Dave Michael Sinsioco, a passionate web developer and designer dedicated to creating clean, interactive, and responsive web applications.</p>
             <div class="skills-list">
-                <h2>Skills & Technologies</h2>
-                <ul>
-                    <li>HTML5 & CSS3</li>
-                    <li>JavaScript</li>
-                    <li>Python & Flask</li>
+                <h2 class="text-[1.4rem] font-bold mb-4 text-[#06b6d4]">Skills & Technologies</h2>
+                <ul class="flex flex-wrap gap-3 list-none p-0 m-0">
+                    <li class="bg-[#0f172a] border border-white/10 text-[#f8fafc] px-[1.25rem] py-2 rounded-full text-[0.95rem] font-medium transition-all duration-200 hover:-translate-y-[2px] hover:border-[#06b6d4]">HTML5 & CSS3</li>
+                    <li class="bg-[#0f172a] border border-white/10 text-[#f8fafc] px-[1.25rem] py-2 rounded-full text-[0.95rem] font-medium transition-all duration-200 hover:-translate-y-[2px] hover:border-[#06b6d4]">JavaScript</li>
+                    <li class="bg-[#0f172a] border border-white/10 text-[#f8fafc] px-[1.25rem] py-2 rounded-full text-[0.95rem] font-medium transition-all duration-200 hover:-translate-y-[2px] hover:border-[#06b6d4]">Python & Flask</li>
                 </ul>
             </div>
         </div>

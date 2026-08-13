@@ -3,18 +3,17 @@
 {% block title %}DaveSnsc - Experience{% endblock %}
 
 {% block extra_css %}
-<link rel="stylesheet" href="{{ url_for('static', filename='css/experience.css') }}">
 {% endblock %}
 
 {% block content %}
-<section id="experience" class="page-section">
-    <div class="container">
-        <h1>Experience</h1>
-        <div class="experience-list">
-            <article class="experience-item">
-                <h3>Web Developer & Designer</h3>
-                <p class="role-meta">Freelance / Personal Projects</p>
-                <p>Designing and building web applications with modern frontend & backend tools.</p>
+<section id="experience" class="page-section py-20 relative">
+    <div class="container w-[90%] max-w-[1140px] mx-auto px-4">
+        <h1 class="text-[clamp(2rem,5vw,3.2rem)] font-bold text-[#f8fafc] mb-3">Experience</h1>
+        <div class="experience-list flex flex-col gap-6 max-w-[800px] mx-auto">
+            <article class="experience-item bg-transparent border-none p-0">
+                <h3 class="text-[1.3rem] font-bold text-[#f8fafc] mb-1">Web Developer & Designer</h3>
+                <p class="role-meta text-[0.9rem] font-semibold text-[#06b6d4] mb-4">Freelance / Personal Projects</p>
+                <p class="text-[#94a3b8] mb-4">Designing and building web applications with modern frontend & backend tools.</p>
             </article>
         </div>
     </div>

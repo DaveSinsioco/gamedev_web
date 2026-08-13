@@ -93,12 +93,12 @@ document.addEventListener('DOMContentLoaded', () => {
         list.innerHTML = '';
         projects.forEach((project) => {
           const article = document.createElement('article');
-          article.className = 'project-card';
+          article.className = 'project-card flex flex-col bg-transparent p-0';
           article.innerHTML = `
-            <h3>${project.title}</h3>
-            <p>${project.description}</p>
-            ${project.technologies ? `<div class="project-tech">${project.technologies.map((tech) => `<span>${tech}</span>`).join('')}</div>` : ''}
-            ${project.demo_url || project.source_url ? `<div class="project-links">${project.demo_url ? `<a href="${project.demo_url}" target="_blank" rel="noreferrer">Live Demo</a>` : ''}${project.source_url ? `<a href="${project.source_url}" target="_blank" rel="noreferrer">Source</a>` : ''}</div>` : ''}
+            <h3 class="text-[1.35rem] font-bold mb-3 text-[#f8fafc] break-words overflow-wrap-anywhere">${project.title}</h3>
+            <p class="flex-1 text-[0.95rem] mb-6 text-[#94a3b8]">${project.description}</p>
+            ${project.technologies ? `<div class="project-tech flex flex-wrap gap-2 mb-[1.25rem]">${project.technologies.map((tech) => `<span class="text-[0.75rem] font-semibold px-[0.6rem] py-[0.25rem] rounded-md bg-[rgba(99,102,241,0.15)] text-[#06b6d4]">${tech}</span>`).join('')}</div>` : ''}
+            ${project.demo_url || project.source_url ? `<div class="project-links flex gap-4 flex-wrap">${project.demo_url ? `<a href="${project.demo_url}" target="_blank" rel="noreferrer" class="text-[#06b6d4] font-semibold hover:text-[#3b82f6] transition-colors duration-200">Live Demo</a>` : ''}${project.source_url ? `<a href="${project.source_url}" target="_blank" rel="noreferrer" class="text-[#06b6d4] font-semibold hover:text-[#3b82f6] transition-colors duration-200">Source</a>` : ''}</div>` : ''}
           `;
           list.appendChild(article);
         });

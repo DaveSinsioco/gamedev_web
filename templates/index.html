@@ -3,46 +3,42 @@
 {% block title %}Dave Michael Sinsioco, Concept Artist{% endblock %}
 
 {% block extra_css %}
-<link rel="stylesheet" href="{{ url_for('static', filename='css/index.css') }}">
-<link rel="stylesheet" href="{{ url_for('static', filename='css/projects.css') }}">
-<link rel="stylesheet" href="{{ url_for('static', filename='css/about.css') }}">
-<link rel="stylesheet" href="{{ url_for('static', filename='css/experience.css') }}">
-<link rel="stylesheet" href="{{ url_for('static', filename='css/contact.css') }}">
+<!-- Page-specific styles migrated to Tailwind utility classes -->
 {% endblock %}
 
 {% block content %}
 
 <!--Hero Section-->
-<section class="hero" id="hero">
-    <div class="container">
-        <p>[ Rule Wise | Concept Artist ]</p>
-        <h1><span class="hero-name">Dave Michael</span><span class="hero-surname">Sinsioco</span></h1>
-        <p>"Everything is relevant, in one way or another, life is waiting at the deepest void"</p>
+<section class="hero pt-[5.5rem] pb-[4.5rem] text-left relative bg-[radial-gradient(circle_at_50%_20%,rgba(99,102,241,0.15)_0%,transparent_60%)]" id="hero">
+    <div class="container w-[90%] max-w-[1140px] mx-auto px-4">
+        <p class="text-[clamp(0.8rem,1.35vw,0.95rem)] max-w-[700px] mb-[0.35rem] text-[#94a3b8] text-left leading-relaxed">[ Rule Wise | Concept Artist ]</p>
+        <h1 class="text-[clamp(2.5rem,6vw,4rem)] font-extrabold tracking-tighter mb-5 text-left leading-[0.8]"><span class="hero-name block text-[clamp(2.6rem,5.6vw,3.7rem)] leading-[0.9] mb-[0.35rem] bg-gradient-to-b from-white to-[#cbd5e1] bg-clip-text text-transparent">Dave Michael</span><span class="hero-surname block text-[clamp(4rem,8.8vw,6rem)] leading-[0.9] mt-0 bg-gradient-to-b from-white to-[#cbd5e1] bg-clip-text text-transparent">Sinsioco</span></h1>
+        <p class="text-[clamp(0.8rem,1.35vw,0.95rem)] max-w-[700px] mb-10 text-[#94a3b8] text-left leading-relaxed">"Everything is relevant, in one way or another, life is waiting at the deepest void"</p>
     </div>
 </section>
 
 <!--Projects Section-->
-<section id="projects" class="page-section">
-    <div class="container">
-        <h2>Projects</h2>
-        <div class="project-list">
+<section id="projects" class="page-section py-20 relative">
+    <div class="container w-[90%] max-w-[1140px] mx-auto px-4">
+        <h2 class="text-[clamp(1.6rem,3.5vw,2.2rem)] font-bold text-[#f8fafc] leading-tight mb-3">Projects</h2>
+        <div class="project-list grid grid-cols-1 md:grid-cols-[repeat(auto-fit,minmax(300px,1fr))] gap-8">
             <!-- Project cards will be added here -->
         </div>
     </div>
 </section>
 
 <!--About Section-->
-<section id="about" class="page-section">
-    <div class="container">
-        <h2>About Me</h2>
-        <div class="about-content">
-            <p>I'm a 20-year-old developer who seeks the best for the people I love. I'm passionate about diving deep and exploring new ideas — concept-making and world-building are my strengths. Make rules, break them, and create something new.</p>
+<section id="about" class="page-section py-20 relative">
+    <div class="container w-[90%] max-w-[1140px] mx-auto px-4">
+        <h2 class="text-[clamp(1.6rem,3.5vw,2.2rem)] font-bold text-[#f8fafc] leading-tight mb-3">About Me</h2>
+        <div class="about-content bg-transparent border-none rounded-none p-0 shadow-none">
+            <p class="text-[1.1rem] leading-[1.8] mb-8 text-[#94a3b8]">I'm a 20-year-old developer who seeks the best for the people I love. I'm passionate about diving deep and exploring new ideas — concept-making and world-building are my strengths. Make rules, break them, and create something new.</p>
             <div class="skills-list">
-                <h3>Skills & Technologies</h3>
-                <ul>
-                    <li>HTML5 & CSS3</li>
-                    <li>JavaScript</li>
-                    <li>Python & Flask</li>
+                <h3 class="text-[1.4rem] font-bold mb-4 text-[#06b6d4]">Skills & Technologies</h3>
+                <ul class="flex flex-wrap gap-3 list-none p-0 m-0">
+                    <li class="bg-[#0f172a] border border-white/10 text-[#f8fafc] px-[1.25rem] py-2 rounded-full text-[0.95rem] font-medium transition-all duration-200 hover:-translate-y-[2px] hover:border-[#06b6d4]">HTML5 & CSS3</li>
+                    <li class="bg-[#0f172a] border border-white/10 text-[#f8fafc] px-[1.25rem] py-2 rounded-full text-[0.95rem] font-medium transition-all duration-200 hover:-translate-y-[2px] hover:border-[#06b6d4]">JavaScript</li>
+                    <li class="bg-[#0f172a] border border-white/10 text-[#f8fafc] px-[1.25rem] py-2 rounded-full text-[0.95rem] font-medium transition-all duration-200 hover:-translate-y-[2px] hover:border-[#06b6d4]">Python & Flask</li>
                 </ul>
             </div>
         </div>
@@ -50,43 +46,43 @@
 </section>
 
 <!--Experience Section-->
-<section id="experience" class="page-section">
-    <div class="container">
-        <h2>Experience</h2>
-        <div class="experience-list">
-            <article class="experience-item">
-                <h3>Web Developer & Designer</h3>
-                <p class="role-meta">Freelance / Personal Projects</p>
-                <p>--Something I can do--</p>
+<section id="experience" class="page-section py-20 relative">
+    <div class="container w-[90%] max-w-[1140px] mx-auto px-4">
+        <h2 class="text-[clamp(1.6rem,3.5vw,2.2rem)] font-bold text-[#f8fafc] leading-tight mb-3">Experience</h2>
+        <div class="experience-list flex flex-col gap-6 max-w-[800px] mx-auto">
+            <article class="experience-item bg-transparent border-none p-0">
+                <h3 class="text-[1.3rem] font-bold text-[#f8fafc] mb-1">Web Developer & Designer</h3>
+                <p class="role-meta text-[0.9rem] font-semibold text-[#06b6d4] mb-4">Freelance / Personal Projects</p>
+                <p class="text-[#94a3b8] mb-4">--Something I can do--</p>
             </article>
         </div>
     </div>
 </section>
 
 <!--Contact Section-->
-<section id="contact" class="page-section">
-    <div class="container">
-        <h2>Contact Me</h2>
-        <form id="contact-form">
-            <div class="form-group">
-                <label for="name">Name</label>
-                <input type="text" id="name" name="name" required>
+<section id="contact" class="page-section py-20 relative">
+    <div class="container w-[90%] max-w-[1140px] mx-auto px-4">
+        <h2 class="text-[clamp(1.6rem,3.5vw,2.2rem)] font-bold text-[#f8fafc] leading-tight mb-3">Contact Me</h2>
+        <form id="contact-form" class="bg-transparent border-none p-0 max-w-[650px] mx-auto mb-12 shadow-none">
+            <div class="form-group mb-6 flex flex-col">
+                <label for="name" class="text-[0.95rem] font-semibold text-[#f8fafc] mb-2">Name</label>
+                <input type="text" id="name" name="name" class="bg-[#090d16] border border-white/10 rounded-lg px-4 py-[0.85rem] font-sans text-base text-[#f8fafc] transition-all duration-200 focus:outline-none focus:border-[#06b6d4] focus:ring-2 focus:ring-[#06b6d4]/50" required>
             </div>
-            <div class="form-group">
-                <label for="email">Email</label>
-                <input type="email" id="email" name="email" required>
+            <div class="form-group mb-6 flex flex-col">
+                <label for="email" class="text-[0.95rem] font-semibold text-[#f8fafc] mb-2">Email</label>
+                <input type="email" id="email" name="email" class="bg-[#090d16] border border-white/10 rounded-lg px-4 py-[0.85rem] font-sans text-base text-[#f8fafc] transition-all duration-200 focus:outline-none focus:border-[#06b6d4] focus:ring-2 focus:ring-[#06b6d4]/50" required>
             </div>
-            <div class="form-group">
-                <label for="message">Message</label>
-                <textarea id="message" name="message" rows="5" required></textarea>
+            <div class="form-group mb-6 flex flex-col">
+                <label for="message" class="text-[0.95rem] font-semibold text-[#f8fafc] mb-2">Message</label>
+                <textarea id="message" name="message" rows="5" class="bg-[#090d16] border border-white/10 rounded-lg px-4 py-[0.85rem] font-sans text-base text-[#f8fafc] transition-all duration-200 focus:outline-none focus:border-[#06b6d4] focus:ring-2 focus:ring-[#06b6d4]/50" required></textarea>
             </div>
-            <button type="submit" id="contact-submit" class="btn">Send Message</button>
-            <p id="contact-success" class="contact-success" style="display:none;">Message sent! I'll get back to you soon.</p>
+            <button type="submit" id="contact-submit" class="btn inline-flex items-center justify-center px-7 py-3 text-base font-semibold rounded-xl bg-gradient-to-r from-[#00f2fe] to-[#4facfe] text-[#090d16] border-none cursor-pointer shadow-[0_4px_14px_rgba(6,182,212,0.3)] transition-all duration-200 hover:-translate-y-[2px] hover:shadow-[0_6px_20px_rgba(6,182,212,0.45)]">Send Message</button>
+            <p id="contact-success" class="contact-success mt-4 px-5 py-[0.85rem] rounded-lg bg-[#06b6d4]/10 border border-[#06b6d4] text-[#06b6d4] font-medium text-[0.95rem]" style="display:none;">Message sent! I'll get back to you soon.</p>
         </form>
-        <div class="contact-socials">
-            <a href="mailto:Sinciocodave@gmail.com" class="contact-link">Email</a>
-            <a href="https://linkedin.com" class="contact-link" target="_blank">LinkedIn</a>
-            <a href="https://github.com" class="contact-link" target="_blank">GitHub</a>
+        <div class="contact-socials flex justify-center gap-6">
+            <a href="mailto:Sinciocodave@gmail.com" class="contact-link inline-flex items-center px-5 py-[0.6rem] border border-white/10 rounded-full text-[#94a3b8] font-medium text-[0.95rem] transition-all duration-200 hover:bg-[#334155] hover:text-[#f8fafc] hover:border-[#06b6d4]">Email</a>
+            <a href="https://linkedin.com" class="contact-link inline-flex items-center px-5 py-[0.6rem] border border-white/10 rounded-full text-[#94a3b8] font-medium text-[0.95rem] transition-all duration-200 hover:bg-[#334155] hover:text-[#f8fafc] hover:border-[#06b6d4]" target="_blank">LinkedIn</a>
+            <a href="https://github.com" class="contact-link inline-flex items-center px-5 py-[0.6rem] border border-white/10 rounded-full text-[#94a3b8] font-medium text-[0.95rem] transition-all duration-200 hover:bg-[#334155] hover:text-[#f8fafc] hover:border-[#06b6d4]" target="_blank">GitHub</a>
         </div>
     </div>
 </section>
