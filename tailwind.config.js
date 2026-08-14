@@ -21,11 +21,11 @@ module.exports = {
         'accent-secondary': '#3b82f6',
       },
       fontFamily: {
-        sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif'],
-        notepad: ['"Pixelify Sans"', 'monospace'],
-        mono: ['"Pixelify Sans"', 'monospace'],
-        pixel: ['"Pixelify Sans"', 'monospace'],
-        logo: ['Century Gothic', 'CenturyGothic', 'AppleGothic', 'sans-serif'],
+        sans: ['"Press Start 2P"', '"VT323"', '"Courier New"', 'monospace'],
+        notepad: ['"Press Start 2P"', '"VT323"', '"Courier New"', 'monospace'],
+        mono: ['"Press Start 2P"', '"VT323"', '"Courier New"', 'monospace'],
+        pixel: ['"Press Start 2P"', '"VT323"', '"Courier New"', 'monospace'],
+        logo: ['"Press Start 2P"', '"VT323"', '"Courier New"', 'monospace'],
       },
       boxShadow: {
         'accent-glow': '0 4px 14px rgba(6, 182, 212, 0.3)',
